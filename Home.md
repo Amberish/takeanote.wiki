@@ -5,7 +5,7 @@ This plugin is for taking notes online, while checking out website. It could be 
 I am learning to create javascript plugin. This is my first ever plugin. Progress is fine, however not much has been created till this writing.
 
 ### Progress
-Till now only a panel could be created with some customization. There are to alignment for the panel top and bottom. Panel show and hide function is working.
+Till now only a panel is created with some customization. Two options of alignment are available: top and bottom. Panel show and hide function is working.
 
 ### Usage:
 HTML:
